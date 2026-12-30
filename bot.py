@@ -5,7 +5,7 @@ import asyncio
 from telegram import Update
 from telegram.ext import Application, CommandHandler, ContextTypes
 
-TOKEN = os.environ["BOT_TOKEN"]
+TOKEN = os.environ["9211644137:AAGlOtpV9f6KzsAkOggEm5W3pDMvq5ux9G0"]
 
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
